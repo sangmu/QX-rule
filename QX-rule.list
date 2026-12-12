@@ -25,9 +25,16 @@ host-suffix,investingapp.net,proxy
 host-suffix,ptwxz.com,proxy
 IP-CIDR,95.161.76.100/31,REJECT
 host,push2.eastmoney.com,direct
+host-suffix,mediafire.com,direct
 #airpot
 host-suffix,jusesub.com,proxy
 host-suffix,portal.tkv.one,proxy
+host-suffix,yjys.me,direct
+host-suffix,sntp.me,direct
+#huggingface
+host-suffix,hf-mirror.com,direct
+host,us.aws.cdn.hf.co,,direct
+
 
 #12306
 host-suffix,ad.12306.cn,direct
