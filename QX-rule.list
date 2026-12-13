@@ -33,7 +33,7 @@ host-suffix,yjys.me,direct
 host-suffix,sntp.me,direct
 #huggingface
 host-suffix,hf-mirror.com,direct
-host,us.aws.cdn.hf.co,,direct
+host,us.aws.cdn.hf.co,direct
 
 
 #12306
