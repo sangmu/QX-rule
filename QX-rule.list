@@ -20,6 +20,8 @@ host,embya.yusen.cyou,Emby
 host,emby.yusen.cc.cd,Emby
 host,proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com,Emby
 host-suffix,5671234.xyz,Emby
+host,cdn.aurx.top,direct
+host,emby.aurx.top,Emby
 #other
 host-suffix,investing.com,proxy
 host-suffix,investingapp.net,proxy
